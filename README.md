@@ -1,1 +1,1 @@
-# javascript_concept_practice_codes
+Some hands on of basic concepts of JavaScript is uploaded here.
